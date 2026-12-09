@@ -1,0 +1,25 @@
+body {
+  background-color: lightblue;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+img {
+  width: 400px;
+  height: 250px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
